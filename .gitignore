@@ -1,0 +1,19 @@
+# Dependencies & build output
+node_modules/
+dist/
+.venv/
+*.tsbuildinfo
+
+# Heavy model weights & archives (ONNX runtime model in public/models/best.onnx is tracked)
+*.pt
+*.zip
+
+# Environment & secrets
+.env*
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
